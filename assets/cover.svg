@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="Menlo, 'SF Mono', 'DejaVu Sans Mono', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="420" fill="url(#bg)"/>
+  <rect width="1000" height="420" fill="none" stroke="#30363d" stroke-width="2"/>
+  <g stroke="#21262d" stroke-width="1">
+    <line x1="0" y1="105" x2="1000" y2="105"/>
+    <line x1="0" y1="315" x2="1000" y2="315"/>
+    <line x1="500" y1="0" x2="500" y2="420"/>
+  </g>
+
+  <!-- the raw samples it learns from (faint, right) -->
+  <g fill="#1d242d" font-size="13">
+    <text x="560" y="118">users.ndjson</text>
+    <text x="560" y="142">{"id":1,"name":"Ada","age":30}</text>
+    <text x="560" y="164">{"id":2,"age":30.5}</text>
+    <text x="560" y="186">{"id":3,"name":"Lin","age":41}</text>
+    <text x="560" y="220" font-size="12">3 samples in · 1 schema out →</text>
+  </g>
+
+  <!-- terminal dots -->
+  <g>
+    <circle cx="936" cy="34" r="6" fill="#f85149"/>
+    <circle cx="958" cy="34" r="6" fill="#d29922"/>
+    <circle cx="980" cy="34" r="6" fill="#3fb950"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="60" y="118" font-size="64" font-weight="700" letter-spacing="-1">
+    <tspan fill="#58a6ff">mk</tspan><tspan fill="#3fb950">schema</tspan>
+  </text>
+  <text x="62" y="156" font-size="20" fill="#8b949e">a JSON Schema from your sample JSON</text>
+
+  <!-- merged-schema summary card -->
+  <g>
+    <rect x="56" y="186" width="486" height="172" rx="10" fill="#0b0f14" stroke="#30363d" stroke-width="1.5"/>
+    <text x="78" y="214" font-size="14.5" fill="#6e7681">$ mkschema --ndjson users.ndjson</text>
+    <text x="78" y="246" font-size="15.5"><tspan fill="#79c0ff" font-weight="700">id</tspan>      <tspan fill="#8b949e">integer</tspan>     <tspan fill="#3fb950">● required</tspan></text>
+    <text x="78" y="272" font-size="15.5"><tspan fill="#79c0ff" font-weight="700">name</tspan>    <tspan fill="#8b949e">string</tspan>      <tspan fill="#6e7681">optional — missing in 1</tspan></text>
+    <text x="78" y="298" font-size="15.5"><tspan fill="#79c0ff" font-weight="700">age</tspan>     <tspan fill="#d29922">number</tspan>      <tspan fill="#6e7681">30 + 30.5 unioned</tspan></text>
+    <text x="78" y="332" font-size="14" fill="#6e7681">key in every sample → required · types unioned · draft 2020-12</text>
+  </g>
+
+  <!-- install hint -->
+  <text x="60" y="392" font-size="17" fill="#58a6ff">$ npx mkschema <tspan fill="#6e7681">·</tspan> pip install mkschema <tspan fill="#6e7681">· merges many samples</tspan></text>
+</svg>

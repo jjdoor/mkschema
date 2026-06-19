@@ -1,0 +1,42 @@
+{
+  "name": "mkschema",
+  "version": "0.1.0",
+  "description": "Generate a JSON Schema from sample JSON — merge multiple samples (or NDJSON) with type + format inference and required-key detection. Zero dependencies.",
+  "bin": {
+    "mkschema": "bin/cli.js"
+  },
+  "main": "src/core.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "json-schema",
+    "schema",
+    "json",
+    "generate",
+    "infer",
+    "ndjson",
+    "openapi",
+    "cli",
+    "codegen",
+    "validation"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jjdoor/mkschema.git"
+  },
+  "homepage": "https://github.com/jjdoor/mkschema#readme",
+  "bugs": {
+    "url": "https://github.com/jjdoor/mkschema/issues"
+  }
+}
